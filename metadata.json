@@ -1,0 +1,8 @@
+{
+  "name": "دار الملك للتسوق الفاخر | Al-Malik Store",
+  "description": "متجر إلكتروني عراقي عصري وفاخر للإلكترونيات والمنزليات والمستلزمات اليومية مع الدفع عند الاستلام والطلب السريع عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
